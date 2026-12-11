@@ -1,0 +1,6 @@
+{
+  "name": "مَشْهَد استوديو — صناعة الفيديو بالذكاء الاصطناعي",
+  "description": "استوديو احترافي لصناعة فيديوهات يوتيوب وريلز وتيك توك من قصة مكتوبة أو مقطع صوتي مع تعليق صوتي وترجمة حركية وتصدير مباشر.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
